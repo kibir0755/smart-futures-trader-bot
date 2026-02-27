@@ -51,7 +51,7 @@ export interface TickerData {
   volume: string;
 }
 
-class BinanceService {
+export class BinanceService {
   private baseURL = 'https://fapi.binance.com';
   private apiClient: AxiosInstance;
   private credentials: BinanceCredentials | null = null;

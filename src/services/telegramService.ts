@@ -18,7 +18,7 @@ export interface TradeNotification {
   timestamp: string;
 }
 
-class TelegramService {
+export class TelegramService {
   private config: TelegramConfig | null = null;
 
   setConfig(config: TelegramConfig) {

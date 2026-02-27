@@ -44,7 +44,7 @@ export interface TradingStats {
   averagePnl: number;
 }
 
-class TradingService {
+export class TradingService {
   private isTrading = false;
   private config: TradingConfig | null = null;
   private activeTrades: Map<string, Trade> = new Map();

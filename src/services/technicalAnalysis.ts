@@ -35,7 +35,7 @@ export interface TradingSignal {
   reasoning: string[];
 }
 
-class TechnicalAnalysisService {
+export class TechnicalAnalysisService {
   // RSI Calculation
   calculateRSI(prices: number[], period: number = 14): number {
     if (prices.length < period + 1) return 50;
